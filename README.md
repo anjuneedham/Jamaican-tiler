@@ -9,6 +9,7 @@ index.html      the whole page
 styles.css      all styling (mobile-first, designed at 390px)
 app.js          estimator logic + rate table + page behaviour
 success.html    where the form lands if JavaScript is off
+404.html        branded not-found page that keeps the estimator CTA
 netlify.toml    publish settings, caching and security headers
 images/         labelled placeholders — replace with real photos
 robots.txt      sitemap pointer
@@ -29,7 +30,29 @@ sitemap.xml     one URL
 
 1. Netlify → **Add new site → Import an existing project** → pick this repository.
 2. Build command: **leave empty**. Publish directory: **`.`** (already set in `netlify.toml`).
-3. **Deploy site.**
+3. **Pick the right branch.** Netlify deploys the *production branch*, which defaults to
+   `main`. If the site lives on another branch, set it under **Branch to deploy** during
+   import — or afterwards at **Site configuration → Build & deploy → Branches and deploy
+   contexts → Production branch**, then **Deploys → Trigger deploy**.
+4. **Deploy site.**
+
+### If the deployed site shows "Page not found"
+
+Netlify deployed successfully but couldn't find an `index.html` in what it published.
+Almost always one of three things:
+
+* **Wrong branch.** Netlify is building `main` while the site sits on another branch.
+  Check **Deploys → the latest deploy** — it names the branch it built. Fix it at
+  **Site configuration → Build & deploy → Branches and deploy contexts → Production
+  branch**, then trigger a fresh deploy.
+* **Nested folder (drag-and-drop).** If you dragged the *parent* of this folder onto
+  Netlify Drop, the site ends up at `/Jamaican-tiler/` instead of the root. Drag the folder
+  that directly contains `index.html`.
+* **Wrong publish directory.** It must be `.` (the repo root). Confirm at
+  **Site configuration → Build & deploy → Build settings → Publish directory**.
+
+To see what actually got published: **Deploys → the latest deploy → Deploy file browser**.
+`index.html` must be at the top level.
 
 **Custom domain (kept in the client's own name)**
 

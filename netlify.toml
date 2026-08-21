@@ -1,7 +1,7 @@
 # ── Netlify configuration — static site, no build step ─────────────────────
+# No build step — publish the repo root exactly as it is.
 [build]
   publish = "."
-  command = ""
 
 [build.processing]
   skip_processing = false
