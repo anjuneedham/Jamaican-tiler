@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="750" viewBox="0 0 1000 750" role="img" aria-label="BEFORE / AFTER 2 placeholder">
+<defs>
+<pattern id="g" width="56" height="56" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="56" height="56" fill="#1B1E23"/>
+<rect width="52" height="52" x="2" y="2" fill="#22262C"/>
+</pattern>
+</defs>
+<rect width="1000" height="750" fill="url(#g)"/>
+<g fill="#C8933A" font-family="Helvetica,Arial,sans-serif" text-anchor="middle">
+<text x="500" y="361" font-size="38" font-weight="bold" letter-spacing="1">BEFORE / AFTER 2</text>
+<text x="500" y="397" font-size="22" fill="#F5F2EC">1000 × 750 px — square-ish job photo</text>
+<text x="500" y="427" font-size="17" fill="#8C9098">REPLACE WITH A REAL PHOTO OF YOUR OWN WORK</text>
+</g>
+</svg>

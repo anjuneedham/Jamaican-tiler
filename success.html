@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en-JM">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thanks — your tile estimate request is in | Jamaican Tiler</title>
+<meta name="description" content="Your estimate request has been received. Jamaican Tiler will be in touch by WhatsApp or phone.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14161A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314161A'/%3E%3Cg fill='%23C8933A'%3E%3Crect x='4' y='4' width='11' height='11'/%3E%3Crect x='17' y='17' width='11' height='11'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Fonts load without blocking the first paint: app.js flips media to "all" once
+     the page is parsed. Falls back to Helvetica/Arial if Google Fonts is slow or down. -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .thanks{min-height:100svh; display:grid; place-items:center; background:var(--charcoal); color:var(--bone); text-align:center; padding:40px 0}
+  .thanks__inner{max-width:34rem}
+  .thanks h1{font-size:clamp(1.9rem,6vw,3rem)}
+  .thanks p{color:var(--ink-dim)}
+  .thanks__actions{display:grid; gap:10px; margin-top:26px}
+  @media (min-width:560px){ .thanks__actions{grid-auto-flow:column; justify-content:center} }
+</style>
+</head>
+<body>
+<main class="thanks">
+  <div class="wrap thanks__inner">
+    <p class="eyebrow" style="color:var(--brass)">Request received</p>
+    <h1>Thanks — that’s in.</h1>
+    <p>Your details are with the tiler. You’ll get a call or a WhatsApp message to set up the site visit that confirms your price.</p>
+    <p class="microcopy" style="color:var(--ink-dim)">Remember: the figure you saw is a ballpark range, not a fixed quote. The final price is set after the site visit.</p>
+    <div class="thanks__actions">
+      <!-- CLIENT: real WhatsApp number here too -->
+      <a class="btn btn--brass btn--xl" href="https://wa.me/8765551234?text=Hi%2C%20I%20just%20submitted%20the%20estimator%20on%20your%20site." target="_blank" rel="noopener">Message on WhatsApp now</a>
+      <a class="btn btn--outline btn--xl" href="/">Back to the site</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>

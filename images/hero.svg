@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Hero photo placeholder">
+<defs><pattern id="g" width="80" height="80" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="80" height="80" fill="#1B1E23"/><rect width="74" height="74" x="3" y="3" fill="#23272E"/></pattern></defs>
+<rect width="1600" height="1000" fill="url(#g)"/>
+<g font-family="Helvetica,Arial,sans-serif" text-anchor="middle">
+<text x="800" y="170" font-size="46" font-weight="bold" fill="#C8933A" letter-spacing="3">HERO PHOTO SLOT</text>
+<text x="800" y="222" font-size="26" fill="#F5F2EC">1600 × 1000 px — his best finished floor or bathroom</text>
+<text x="800" y="266" font-size="22" fill="#8C9098">REPLACE images/hero.svg WITH hero.webp + hero.jpg</text>
+</g></svg>
